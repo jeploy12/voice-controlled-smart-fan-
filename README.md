@@ -201,8 +201,3 @@ monitor_speed = 115200
 - [ ] mDNS name such as `http://smartfan.local`
 - [ ] Over-the-air (OTA) firmware updates
 - [ ] Optional MQTT or cloud integration
-
-🙏 Credits
-
-- Based on the *Voice-Controlled Smart Fan* project from Internet of Things with ESP32 (Packt Publishing).
-- Built with [PlatformIO](https://platformio.org/) and the [Arduino-ESP32](https://github.com/espressif/arduino-esp32) core.
