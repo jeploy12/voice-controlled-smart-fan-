@@ -57,6 +57,13 @@ The command box reads numbers first, then keywords.
 
 Command | Result 
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4fe8bc61-a18b-4d50-bac8-777315c48bc2" />
+
+
+
+
+
+
  
  `set fan to 50` | 66 |
  `set fan to 20` | 33 |
