@@ -59,11 +59,6 @@ Command | Result
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4fe8bc61-a18b-4d50-bac8-777315c48bc2" />
 
-
-
-
-
-
  
  `set fan to 50` | 66 |
  `set fan to 20` | 33 |
@@ -82,7 +77,7 @@ Command | Result
 │           Smart Fan             │
 │          Level: 66%             │
 │                                 │
-│  [OFF] [LOW] [NORMAL] [HIGH]    │
+│  [OFF] [LOW] [NORMAL] [HIGH]    │ 
 │                                 │
 │  [ set fan to 50      ] [Send]  │
 └─────────────────────────────────┘
