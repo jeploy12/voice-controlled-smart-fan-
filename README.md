@@ -84,10 +84,11 @@ Command | Result
  HTTP endpoints
 
 | Endpoint | Example | Purpose |
-|---|---|---|
-| `GET /` | `http://192.168.x.x/` | Shows the control page |
-| `GET /set?level=N` | `/set?level=66` | Sets the level directly |
-| `GET /cmd?text=...` | `/cmd?text=set+fan+to+50` | Parses a text command |
+
+
+| `GET /` | `http://192.168.x.x/` | Shows the control page 
+| `GET /set?level=N` | `/set?level=66` | Sets the level directly 
+| `GET /cmd?text=...` | `/cmd?text=set+fan+to+50` | Parses a text command 
 
 🔧 Hardware
 
