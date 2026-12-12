@@ -16,7 +16,7 @@ It runs a small web server directly on the ESP32, so there is no cloud account, 
 
 It is a local-only adaptation of the *Voice-Controlled Smart Fan*. The original uses Amazon Alexa, AWS IoT Core, and Lambda. This version replaces them with an on-device web page and a text command box, and keeps the same speed logic.
 
-✨ Features
+✨ Features  
 
 | Feature | Description |
 
