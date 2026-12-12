@@ -14,7 +14,7 @@ This project turns an ESP32 into a smart fan controller with four speed levels: 
 
 It runs a small web server directly on the ESP32, so there is no cloud account, no card, and no subscription. Open the board's IP address in any browser on the same Wi-Fi and you can control the fan right away.
 
-It is a local-only adaptation of the *Voice-Controlled Smart Fan* project (Chapter 12) from the book *Internet of Things with ESP32* (Packt). The original uses Amazon Alexa, AWS IoT Core, and Lambda. This version replaces them with an on-device web page and a text command box, and keeps the same speed logic.
+It is a local-only adaptation of the *Voice-Controlled Smart Fan*. The original uses Amazon Alexa, AWS IoT Core, and Lambda. This version replaces them with an on-device web page and a text command box, and keeps the same speed logic.
 
 ✨ Features
 
